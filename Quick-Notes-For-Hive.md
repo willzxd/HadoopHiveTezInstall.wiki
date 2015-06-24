@@ -1,7 +1,7 @@
 
-    Installing Hive
+Installing Hive
 
-    Running Hive
+Running Hive
 
         Thrift application -> Hive Thrift Client -> Hive server -> Driver -> (Metastore -> Metastore database) && (FileSystem -> Hadoop cluster) && (Execution Engine -> Hadoop cluster)
 
